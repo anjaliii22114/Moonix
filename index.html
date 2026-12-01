@@ -1,0 +1,124 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Moonix – Moon Science and Exploration</title><meta name="description" content="Moonix explains the Moon’s origin, surface, tides and the history of lunar exploration in clear language.">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet"><style>
+:root{--bg:#F2F5F4;--surface:#fff;--ink:#13262B;--muted:#4F6368;--line:#D3DDDC;--night:#0E2429;--n2:#1D4A52;--moon:#E6F0F0;--acc:#1F7A78;--soft:#D9EEEC;--btn:#CFE9E6;--serif:'Fraunces',Georgia,serif;--sans:'DM Sans',system-ui,-apple-system,'Segoe UI',Arial,sans-serif;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0B1A1E;--surface:#112429;--ink:#E6F0F0;--muted:#9DB4B7;--line:#223A40;--acc:#6FD0C9;--soft:#163238;--n2:#1D4A52;}}
+:root[data-theme="dark"]{--bg:#0B1A1E;--surface:#112429;--ink:#E6F0F0;--muted:#9DB4B7;--line:#223A40;--acc:#6FD0C9;--soft:#163238;--n2:#1D4A52;}
+html{scroll-behavior:smooth;scroll-padding-top:90px}*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.05rem/1.7 var(--sans)}
+a{color:inherit}a:focus-visible,summary:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}.read{max-width:720px;margin:0 auto}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:64px;gap:14px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:600 1.5rem/1 var(--serif)}.logo svg{width:30px;height:30px}
+nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;font-size:.95rem;font-weight:500}nav a{text-decoration:none;color:var(--muted)}nav a:hover{color:var(--ink)}
+@media(max-width:760px){nav ul{gap:14px;font-size:.88rem}nav li.opt{display:none}}
+.ph{margin:0;position:relative;overflow:hidden;border-radius:14px;background:linear-gradient(160deg,var(--n2),var(--night) 70%);aspect-ratio:16/9}
+.ph::before{content:"";position:absolute;width:34%;aspect-ratio:1;border-radius:50%;right:12%;top:16%;background:radial-gradient(circle at 35% 35%,#FBF7EA,#CFC9B2)}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ph figcaption{position:absolute;left:0;right:0;bottom:0;padding:8px 14px;font-size:.8rem;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.6))}
+.hero{background:var(--night);color:var(--moon)}.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;padding-top:64px;padding-bottom:72px}
+.hero h1{font:400 clamp(2.3rem,5.5vw,4rem)/1.05 var(--serif);margin:0 0 18px}.hero p{font-size:1.15rem;color:#C5CAE0;max-width:46ch;margin:0 0 26px}
+.btn{display:inline-block;background:var(--btn);color:#14182B;font-weight:600;text-decoration:none;padding:13px 24px;border-radius:999px;margin:0 8px 8px 0}.btn.alt{background:transparent;color:var(--moon);border:1px solid #5A6385}
+@media(max-width:800px){.hero .wrap{grid-template-columns:1fr;padding-top:40px;padding-bottom:48px}}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);background:var(--surface);border-bottom:1px solid var(--line)}
+.stats div{padding:22px 20px;border-right:1px solid var(--line)}.stats div:last-child{border:0}
+.stats b{display:block;font:600 1.9rem/1.1 var(--serif);color:var(--acc)}.stats span{font-size:.92rem;color:var(--muted)}
+@media(max-width:760px){.stats{grid-template-columns:1fr 1fr}.stats div:nth-child(2){border-right:0}.stats div:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+section{padding:60px 0}h2{font:600 clamp(1.7rem,3.6vw,2.3rem)/1.2 var(--serif);margin:0 0 14px}h3{font:600 1.4rem/1.3 var(--serif);margin:38px 0 8px}
+.lead{color:var(--muted);font-size:1.1rem;max-width:64ch;margin:0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px;margin-top:28px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden}.card .ph{border-radius:0;aspect-ratio:3/2}
+.card div{padding:18px 20px 22px}.card h3{margin:0 0 6px;font-size:1.2rem}.card p{margin:0 0 10px;color:var(--muted);font-size:.96rem}.card a{font-weight:600;color:var(--acc);text-decoration:none}
+.article{background:var(--surface);border-block:1px solid var(--line)}.article h1{font:400 clamp(2rem,5vw,3.1rem)/1.1 var(--serif);margin:0 0 12px}
+.meta{color:var(--muted);font-size:.92rem;margin-bottom:24px}
+.article p,.article li{font-family:var(--serif);font-size:1.18rem;line-height:1.75}.article p{margin:0 0 18px}
+.article ul,.article ol{padding-left:1.3em;margin:0 0 18px}.article li{margin-bottom:8px}.article .ph{margin:26px 0}
+.toc{border:1px solid var(--line);border-radius:12px;padding:18px 22px;margin:0 0 30px;background:var(--bg)}.toc ol{margin:10px 0 0;columns:2}.toc li{font:400 .96rem/1.5 var(--sans)!important}
+@media(max-width:600px){.toc ol{columns:1}}
+.note{border-left:4px solid var(--acc);background:var(--soft);padding:14px 18px;border-radius:0 10px 10px 0;margin:24px 0}.note p{font:400 .98rem/1.6 var(--sans)!important;margin:0!important;color:var(--ink)}
+.tablebox{overflow-x:auto;margin:0 0 22px}table{border-collapse:collapse;width:100%;min-width:480px;font:400 .97rem/1.5 var(--sans)}
+th,td{text-align:left;padding:11px 14px;border-bottom:1px solid var(--line)}th{background:var(--bg)}
+.timeline{list-style:none;padding:0!important;border-left:2px solid var(--acc);margin-left:8px!important}.timeline li{padding-left:22px;position:relative}
+.timeline li::before{content:"";position:absolute;left:-7px;top:.7em;width:12px;height:12px;border-radius:50%;background:var(--acc)}.timeline b{font-family:var(--sans);font-size:.95rem}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:0 0 22px}.two div{border:1px solid var(--line);border-radius:12px;padding:16px 20px;background:var(--bg)}
+.two h4{margin:0 0 8px;font:600 1.1rem var(--serif)}.two ul{margin:0;padding-left:1.1em}.two li{font:400 .98rem/1.55 var(--sans)!important;margin-bottom:5px}
+@media(max-width:640px){.two{grid-template-columns:1fr}}
+.phases{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:0 0 24px}
+.phases figure{margin:0;text-align:center;background:var(--night);border-radius:12px;padding:12px 6px;color:var(--moon);font:500 .82rem/1.3 var(--sans)}
+.phases svg{width:64px;height:64px;display:block;margin:0 auto 6px}
+@media(max-width:560px){.phases{grid-template-columns:repeat(2,1fr)}}
+details{border-bottom:1px solid var(--line);padding:16px 0}summary{cursor:pointer;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::after{content:"+";color:var(--acc);font-size:1.4rem;line-height:1}details[open] summary::after{content:"–"}details p{color:var(--muted);margin:10px 0 0}
+.sources li{margin-bottom:6px}.sources a{color:var(--acc)}
+.disclaimer{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:28px}.disclaimer h2{font-size:1.5rem}.disclaimer p{color:var(--muted);margin:0 0 12px;font-size:.98rem}
+footer{background:var(--night);color:#C5CAE0;padding:48px 0 30px;font-size:.95rem}footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:32px}
+footer h4{margin:0 0 10px;color:#fff;font:600 1.05rem var(--serif)}footer ul{list-style:none;margin:0;padding:0}footer li{margin-bottom:8px}
+footer a{color:#C5CAE0;text-decoration:none}footer a:hover{color:#fff;text-decoration:underline}
+footer .small{border-top:1px solid rgba(255,255,255,.12);margin-top:30px;padding-top:18px;font-size:.85rem;color:#98A0BE}
+@media(max-width:720px){footer .cols{grid-template-columns:1fr}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<header class="top"><div class="wrap bar"><a class="logo" href="#top" aria-label="Moonix home"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="#CFE9E6"/><circle cx="22" cy="12" r="12" fill="var(--bg)"/></svg>Moonix</a>
+<nav aria-label="Main"><ul><li><a href="#topics">Topics</a></li><li><a href="#guide">Moon science</a></li><li class="opt"><a href="#faq">FAQ</a></li><li class="opt"><a href="#about">About</a></li><li><a href="#contact">Contact</a></li></ul></nav></div></header>
+<main id="top"><div class="hero"><div class="wrap"><div><h1>The Moon, explained.</h1><p>Moonix covers the science and exploration of Earth’s only natural satellite: how it formed, what its surface is like and how we have reached it.</p><a class="btn" href="#guide">Read the Moon guide</a><a class="btn alt" href="#topics">Browse topics</a></div><figure class="ph"><img src="images/hero.jpg" alt="Detailed view of the Moon against black space" onerror="this.remove()"></figure></div></div>
+<div class="stats"><div><b>4.5 billion</b><span>years old (approx.)</span></div><div><b>1/6</b><span>of Earth’s gravity</span></div><div><b>12 people</b><span>have walked on the Moon</span></div><div><b>3.8 cm/yr</b><span>rate it moves away from Earth</span></div></div>
+<section id="topics"><div class="wrap"><h2>Explore Moon science</h2><p class="lead">Clear, well-organised articles about the Moon’s origin, surface, tides and missions.</p><div class="cards"><div class="card"><figure class="ph"><img src="images/origin.jpg" alt="Artist view of a giant impact forming the Moon" onerror="this.remove()"></figure><div><h3>Origin of the Moon</h3><p>The giant-impact idea and what Moon rocks tell us.</p><a href="#origin">Read more</a></div></div><div class="card"><figure class="ph"><img src="images/exploration.jpg" alt="Lunar lander on the Moon" onerror="this.remove()"></figure><div><h3>Exploration</h3><p>From the first probes to Apollo, Chang’e and Chandrayaan.</p><a href="#explore">See the timeline</a></div></div><div class="card"><figure class="ph"><img src="images/craters.jpg" alt="Craters on the Moon" onerror="this.remove()"></figure><div><h3>Surface and craters</h3><p>Maria, highlands, regolith and why craters last so long.</p><a href="#surface">Learn about the surface</a></div></div><div class="card"><figure class="ph"><img src="images/tides.jpg" alt="Ocean waves at high tide" onerror="this.remove()"></figure><div><h3>Tides and eclipses</h3><p>How the Moon’s gravity shapes the sea and the sky.</p><a href="#tides">Understand tides</a></div></div></div></div></section>
+<section class="article" id="guide"><div class="wrap"><div class="read"><article><h1>The Moon Explained: Origins, Surface and Exploration</h1><div class="meta">By the Moonix team · Updated December 2026 · 14 min read</div><p>The Moon is the most familiar object in the night sky and the only other world humans have visited. This guide covers how it formed, what it is made of, how it affects Earth and how we have explored it.</p><figure class="ph"><img src="images/article-main.jpg" alt="Detailed close-up of the Moon’s cratered surface" onerror="this.remove()"><figcaption>The Moon’s surface preserves a record of billions of years of impacts.</figcaption></figure>
+<nav class="toc" aria-label="In this guide"><strong>In this guide</strong><ol><li><a href="#origin">How the Moon formed</a></li><li><a href="#facts">The Moon at a glance</a></li><li><a href="#surface">Surface and terrain</a></li><li><a href="#tides">Tides</a></li><li><a href="#eclipse">Eclipses</a></li><li><a href="#explore">Exploration timeline</a></li><li><a href="#water">Water ice</a></li><li><a href="#why">Why return?</a></li><li><a href="#culture">The Moon in culture</a></li></ol></nav>
+<h3 id="origin">1. How the Moon formed</h3>
+<p>The most widely supported explanation is the giant-impact hypothesis. About 4.5 billion years ago, soon after Earth formed, a Mars-sized body is thought to have struck the young Earth. The debris thrown into orbit gradually clumped together to form the Moon. Rock samples brought back by the Apollo missions have a chemical makeup very similar to Earth’s outer layers, which fits this idea.</p>
+<h3 id="facts">2. The Moon at a glance</h3>
+<div class="tablebox"><table><thead><tr><th>Property</th><th>Value</th></tr></thead><tbody>
+<tr><td>Average distance from Earth</td><td>about 384,400 km</td></tr>
+<tr><td>Diameter</td><td>about 3,474 km (roughly a quarter of Earth’s)</td></tr>
+<tr><td>Surface gravity</td><td>about 1.62 m/s², roughly one-sixth of Earth’s</td></tr>
+<tr><td>Orbit around Earth</td><td>about 27.3 days</td></tr>
+<tr><td>Day and night</td><td>about 29.5 Earth days from sunrise to sunrise</td></tr>
+<tr><td>Surface temperature</td><td>from around 120°C in sunlight to below −170°C in darkness</td></tr>
+<tr><td>Atmosphere</td><td>Almost none, only a very thin exosphere</td></tr></tbody></table></div>
+<p>The Moon is tidally locked to Earth, which means it spins once for every orbit. That is why we always see the same face. The Moon is also slowly drifting away from Earth by roughly 3.8 centimetres each year, measured using reflectors left on the surface by Apollo astronauts.</p>
+<h3 id="surface">3. What the surface is like</h3>
+<p>The Moon has two main types of terrain. The bright <strong>highlands</strong> are ancient, heavily cratered crust. The darker <strong>maria</strong> (Latin for “seas”) are huge basins that were flooded with lava billions of years ago. There is no weather to erase marks, so craters can last for billions of years.</p>
+<p>The surface is covered by <strong>regolith</strong>, a layer of fine dust and broken rock created by countless impacts. Lunar dust is sharp and clings to equipment, which is one of the challenges for future missions.</p>
+<figure class="ph"><img src="images/surface.jpg" alt="Lunar craters and mountains lit by low sunlight" onerror="this.remove()"><figcaption>Low sunlight along the terminator makes craters stand out.</figcaption></figure>
+<h3 id="tides">4. The Moon and Earth’s tides</h3>
+<p>The Moon’s gravity pulls on Earth’s oceans, creating bulges of water. As Earth rotates, coastlines pass through these bulges, producing most coasts’ high and low tides roughly twice a day. When the Sun and Moon line up at New and Full Moon, their pull combines to produce larger <strong>spring tides</strong>. At the quarter phases the pulls partly cancel, creating smaller <strong>neap tides</strong>.</p>
+<h3 id="eclipse">5. Eclipses in short</h3>
+<p>Lunar eclipses occur when Earth’s shadow falls on a Full Moon, and solar eclipses occur when a New Moon passes in front of the Sun. The Moon’s orbit is tilted by about five degrees, so the three bodies only line up properly a few times a year.</p>
+<div class="note"><p><strong>Safety:</strong> Lunar eclipses are safe to watch with the naked eye. Never look directly at a solar eclipse without certified eclipse glasses.</p></div>
+<h3 id="explore">6. A short history of Moon exploration</h3>
+<ol class="timeline">
+<li><b>1959:</b> The Soviet Luna 2 becomes the first spacecraft to reach the Moon, and Luna 3 sends the first images of the far side.</li>
+<li><b>20 July 1969:</b> Apollo 11 lands, and Neil Armstrong and Buzz Aldrin become the first people to walk on the Moon.</li>
+<li><b>1969–1972:</b> Six Apollo missions land astronauts, with twelve people in total walking on the surface. Apollo 17 in December 1972 is the last crewed landing so far.</li>
+<li><b>2019:</b> China’s Chang’e 4 makes the first soft landing on the Moon’s far side.</li>
+<li><b>August 2023:</b> India’s Chandrayaan-3 lands near the Moon’s south polar region, making India the fourth country to achieve a soft landing.</li>
+<li><b>Today:</b> Space agencies and private companies are planning new missions, including NASA’s Artemis programme, which aims to return astronauts to the Moon.</li></ol>
+<figure class="ph"><img src="images/apollo.jpg" alt="Astronaut standing on the lunar surface" onerror="this.remove()"><figcaption>Twelve people have walked on the Moon so far.</figcaption></figure>
+<div class="note"><p>Mission schedules change often. For the latest news, please check NASA, ISRO or other official space agencies.</p></div>
+<h3 id="water">7. Water ice and why the poles matter</h3>
+<p>Spacecraft observations suggest there is water ice in permanently shadowed craters near the lunar poles, where sunlight never reaches. If it can be reached and used, it could one day provide drinking water or fuel ingredients for future explorers. This is one reason the south pole has become a focus of new missions.</p>
+<h3 id="why">8. Why return to the Moon?</h3>
+<ul><li><strong>Science:</strong> The Moon holds a well-preserved record of the early Solar System.</li>
+<li><strong>Technology:</strong> It is a nearby place to test life-support, power and landing systems.</li>
+<li><strong>Stepping stone:</strong> Lessons from the Moon can help prepare for longer trips, such as to Mars.</li>
+<li><strong>Inspiration:</strong> Lunar missions inspire students and engineers around the world.</li></ul>
+<h3 id="culture">9. The Moon in human culture</h3>
+<p>The Moon appears in myths, poetry, art and festivals everywhere. In Indian tradition the Moon is known as Chandra, and the name Chandrayaan means “Moon craft”. Lunar calendars still decide the timing of many festivals today. Science and culture can both make the Moon more meaningful.</p>
+<h3>Quick facts to remember</h3>
+<ul><li>The Moon is about 4.5 billion years old.</li><li>You would weigh about one-sixth as much on its surface.</li><li>Sunlight takes just over a second to travel from the Moon to Earth.</li><li>Footprints left on the Moon can last for a very long time because there is no wind or rain.</li></ul>
+<div class="note"><p><strong>Key takeaway:</strong> The Moon is Earth’s nearest neighbour and a window into the early Solar System. Understanding its origin, surface and missions helps us see why it still matters.</p></div>
+</article></div></div></section>
+<section id="faq"><div class="wrap"><div class="read"><h2>Frequently asked questions</h2><details><summary>Why do we always see the same side of the Moon?</summary><p>The Moon is tidally locked: it rotates once for each orbit around Earth.</p></details><details><summary>Is there really a dark side of the Moon?</summary><p>No. The far side gets sunlight just like the near side, but it always faces away from Earth.</p></details><details><summary>Has anyone walked on the Moon recently?</summary><p>The last crewed landing was Apollo 17 in December 1972. New crewed missions are being planned.</p></details><details><summary>Is there water on the Moon?</summary><p>Observations suggest there is water ice in permanently shadowed regions near the poles.</p></details><details><summary>Does Moonix give health or lifestyle advice?</summary><p>No. Moonix covers astronomy and space exploration only.</p></details></div></div></section>
+<section style="padding-top:0"><div class="wrap"><div class="read sources"><h2>Further reading</h2><p class="lead" style="margin-bottom:14px">Trusted public sources if you want to learn more:</p><ul><li><a href="https://science.nasa.gov/moon/" rel="noopener" target="_blank">NASA – Earth’s Moon</a></li><li><a href="https://www.isro.gov.in/" rel="noopener" target="_blank">ISRO – Indian Space Research Organisation</a></li><li><a href="https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/Exploration/Moon" rel="noopener" target="_blank">ESA – Moon Exploration</a></li></ul></div></div></section>
+<section id="about" style="padding-top:0"><div class="wrap"><div class="read"><h2>About Moonix</h2><p class="lead">Moonix explains the Moon through science and exploration. We write original articles based on widely available information from space agencies and research institutions, and we aim to be accurate and clear.</p></div></div></section>
+<section id="contact" style="padding-top:0"><div class="wrap"><div class="read"><h2>Contact</h2><p class="lead">Questions, corrections or topic ideas? Email us at <a href="mailto:hello@yourdomain.com">hello@yourdomain.com</a>. We aim to reply within a few working days.</p></div></div></section>
+<section id="disclaimer" style="padding-top:0"><div class="wrap"><div class="read"><div class="disclaimer"><h2>Disclaimer</h2>
+<p>The content on Moonix is provided for general informational and educational purposes only. We try to keep information accurate and up to date, but we make no guarantees about completeness, accuracy or suitability. Astronomical times, dates and mission details can change, so please check official sources such as NASA or your national space agency for the latest information. Any action you take based on this site, including observing the sky, is at your own risk. Never look directly at the Sun, and take care when observing in the dark.</p>
+<p>This site may include links to third-party websites. We do not control and are not responsible for their content or practices. This site may display advertising, including ads served by third parties such as Google. Advertisements do not represent endorsements by Moonix.</p>
+<p>Please read our <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms &amp; Conditions</a> for more details.</p></div></div></div></section></main>
+<footer><div class="wrap"><div class="cols"><div><h4>Moonix</h4><p>Clear explanations of Moon science and exploration.</p></div>
+<div><h4>Explore</h4><ul><li><a href="#topics">Topics</a></li><li><a href="#guide">Moon science</a></li><li><a href="#faq">FAQ</a></li><li><a href="#about">About</a></li></ul></div>
+<div><h4>Legal</h4><ul><li><a href="privacy.html">Privacy Policy</a></li><li><a href="terms.html">Terms &amp; Conditions</a></li><li><a href="#disclaimer">Disclaimer</a></li><li><a href="#contact">Contact</a></li></ul></div></div>
+<div class="small">© 2026 Moonix. All rights reserved. Content is for general information and education only.</div></div></footer></body></html>
